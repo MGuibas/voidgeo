@@ -1,14 +1,14 @@
-# Configuración de makelove para Marquitos Survivors
-name = "MarquitosSurvivors"
+# Configuración de makelove para Void.geo
+name = "VoidGeo"
 default_targets = ["android"]
 build_directory = "builds"
 
 [love]
-version = "11.4"
+version = "11.5"
 
 [android]
-package = "com.marquitos.survivors"
-name = "Marquitos Survivors"
+package = "com.voidgeo.game"
+name = "Void.geo"
 version_code = 1
 version_name = "1.0.0"
 icon = ""
