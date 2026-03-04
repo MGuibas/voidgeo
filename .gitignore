@@ -1,0 +1,72 @@
+# =============================================
+#  .gitignore para Void.geo (LÖVE2D Project)
+# =============================================
+
+# -------------------
+# Archivos de backup / copias manuales
+# -------------------
+*.backup
+*\ copy.*
+main\ copy.lua
+
+# -------------------
+# Builds generados por makelove
+# -------------------
+builds/
+
+# -------------------
+# lovejs: builds y artefactos generados
+# -------------------
+lovejs/output/
+lovejs/output_folder/
+
+# Archivos de build web generados (por si están en otra carpeta)
+*.love
+*.wasm
+game.js
+game.data
+*.zip
+
+# -------------------
+# Node.js (lovejs/node_modules)
+# -------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------
+# Sistema Operativo
+# -------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# -------------------
+# Editores / IDEs
+# -------------------
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# -------------------
+# LÖVE2D - Datos de guardado en producción
+# (los save files locales del juego NO deben subirse)
+# -------------------
+# En Windows suelen estar en: %APPDATA%/LOVE/VoidGeo
+# Pero por si acaso se crean localmente:
+save/
+saves/
